@@ -8,7 +8,7 @@
         "ioredis": "^5.3.1",
         "ipaddr.js": "1.1.0",
         "jsftp": "0.4.7",
-        "mongodb": "4.13.0",
+        "mongodb": "7.9.0",
         "moment": "^2.24.0",
         "nodeping-mtrext": "^1.0.9",
         "mysql2": "^2.3.3",
